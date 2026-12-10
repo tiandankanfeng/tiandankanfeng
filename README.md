@@ -18,7 +18,7 @@ Find windows across displays and group them by task. Keep-awake and keyboard-cle
 
 ### Recent stars
 
-- [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek) - Mac app that shows the USB-C link speed next to the port when you plug in (6 days ago)
+- [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek) - Mac app that shows the USB-C link speed next to the port when you plug in (1 week ago)
 - [xingpingcn/enhanced-FaaS-in-China](https://github.com/xingpingcn/enhanced-FaaS-in-China) - 提升部署在cloudflare、vercel或netlify的网页在中国的访问速度和稳定性   cf优选域名 | cf优选ip | cloudflare | vercel | netlify | 加速 | 国内 | 中国 | 境内 | 大陆 (1 month ago)
 - [JustVugg/colibri](https://github.com/JustVugg/colibri) - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own. (1 month ago)
 - [imputnet/helium](https://github.com/imputnet/helium) - Private, fast, and honest web browser (1 month ago)
