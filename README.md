@@ -18,7 +18,7 @@ Find windows across displays and group them by task. Keep-awake and keyboard-cle
 
 ### Recent stars
 
-- [yetone/alma](https://github.com/yetone/alma) - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (5 days ago)
+- [yetone/alma](https://github.com/yetone/alma) - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android (6 days ago)
 - [ihou/DiffCode](https://github.com/ihou/DiffCode) - An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (5–6 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates&#39; or your coding agent&#39;s — and committing exactly what you mean. (1 week ago)
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.  (2 weeks ago)
 - [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek) - Mac app that shows the USB-C link speed next to the port when you plug in (4 weeks ago)
